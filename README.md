@@ -49,7 +49,7 @@ staff permissions, two-factor sign-in for staff, and an audit log of every chang
 Python · Django · PostgreSQL · ETA e-invoicing API · Arabic RTL UI
 **~600 tests in CI · 200+ commits · co-developed with one other engineer**
 
-#### [NC Spark](https://github.com/Zeyadmosalem/nc-spark)
+#### [Spark](https://github.com/Zeyadmosalem/spark)
 
 **A role-based compliance training platform that can prove who did what.** Four
 portals and seven authorable activity types. Quizzes are graded server-side: the
