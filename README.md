@@ -21,8 +21,7 @@ I build business web apps end to end: the client portal, the back office, the
 database rules that keep each user in their own data, and the tests that prove it.
 
 Most of my work is for the Egyptian and Arabic-speaking market. I've built an
-accounting and **ETA e-invoicing** system for an accounting firm, a pipeline that turns
-Arabic and English financial-statement PDFs into clean, checked data, and a bilingual
+accounting and **ETA e-invoicing** system for an accounting firm and a bilingual
 finance app a household has used every day since September 2026.
 
 I work in React, TypeScript, Supabase/Postgres, Python and Django, and every project
@@ -49,18 +48,6 @@ staff permissions, two-factor sign-in for staff, and an audit log of every chang
 
 Python · Django · PostgreSQL · ETA e-invoicing API · Arabic RTL UI
 **~600 tests in CI · 200+ commits · co-developed with one other engineer**
-
-#### Financial statements extraction pipeline — client project (private repo)
-
-**Turns listed companies' annual reports into data a financial data platform
-can import.** It finds and downloads the annual reports, locates the balance sheet,
-income statement and cash flow pages, reads them from the PDF text layer with an OCR
-fallback for scans (Arabic-Indic digits included), maps every printed line to the
-platform's codes, and checks the totals add up before anything is staged for human
-review. Built to the client's brief so it can move into their backend without a rewrite.
-
-Python · Pydantic · pdfplumber · Tesseract OCR · SQLite → PostgreSQL · CLI
-**~100 tests, including a hand-checked gold set of real filings**
 
 #### [NC Spark](https://github.com/Zeyadmosalem/nc-spark)
 
