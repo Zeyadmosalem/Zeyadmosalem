@@ -62,7 +62,7 @@ disagree with its record.
 React 19 · Vite 8 · Supabase / Postgres 17 · Edge Functions · Cloudflare Workers
 **1,828 tests · 91% statement coverage · red-team security suites**
 
-[Live demo with made-up data →](https://zeyadmosalem.github.io/portfolio/demos/nc-spark/)
+[Live demo with made-up data →](https://zeyadmosalem.github.io/spark/)
 
 #### Samboza — in production (private repo)
 
